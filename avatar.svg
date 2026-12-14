@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="avatarTitle avatarDesc">
+  <title id="avatarTitle">Illustrated portrait of John Mark Dayon</title>
+  <desc id="avatarDesc">A flat vector portrait of a person with dark hair and round glasses, in front of a warm cream circle and a vermilion disc.</desc>
+  <rect width="600" height="600" fill="#f1ece2"/>
+  <g stroke="#ded7c8" stroke-width="1" fill="none">
+    <path d="M0 150h600M0 300h600M0 450h600M150 0v600M300 0v600M450 0v600"/>
+  </g>
+  <circle cx="408" cy="214" r="128" fill="#c8442c"/>
+  <circle cx="292" cy="342" r="176" fill="#e6dfd0"/>
+
+  <!-- shoulders -->
+  <path d="M104 600c0-104 80-178 196-178s196 74 196 178z" fill="#1b2a44"/>
+  <path d="M300 448l-52 48 52 34 52-34z" fill="#f6f2ea"/>
+
+  <!-- neck -->
+  <path d="M256 366h88v66c0 28-88 28-88 0z" fill="#d3a07f"/>
+
+  <!-- head -->
+  <ellipse cx="300" cy="286" rx="104" ry="118" fill="#e8bfa0"/>
+  <ellipse cx="196" cy="300" rx="14" ry="23" fill="#d3a07f"/>
+  <ellipse cx="404" cy="300" rx="14" ry="23" fill="#d3a07f"/>
+
+  <!-- hair -->
+  <path d="M186 302c-8-90 42-144 114-144s122 54 114 144c-10-54-30-76-46-82-36 18-104 16-138-4-16 8-36 34-44 86z" fill="#171a1c"/>
+  <path d="M300 160c-34 8-58 28-70 58 32-12 76-10 106 4-14-34-24-54-36-62z" fill="#171a1c"/>
+
+  <!-- brows -->
+  <path d="M250 262q16-10 32-4M318 258q16-6 32 4" fill="none" stroke="#171a1c" stroke-width="6" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="268" cy="290" r="6" fill="#171a1c"/>
+  <circle cx="332" cy="290" r="6" fill="#171a1c"/>
+  <!-- glasses -->
+  <g fill="none" stroke="#171a1c" stroke-width="5" opacity=".85">
+    <rect x="242" y="274" width="52" height="40" rx="12"/>
+    <rect x="308" y="274" width="52" height="40" rx="12"/>
+    <path d="M294 292h14"/>
+  </g>
+  <!-- nose -->
+  <path d="M300 306v16q0 7 9 7" fill="none" stroke="#c58c69" stroke-width="5" stroke-linecap="round"/>
+  <!-- mouth -->
+  <path d="M278 352q22 18 44 0" fill="none" stroke="#a9654a" stroke-width="6" stroke-linecap="round"/>
+</svg>

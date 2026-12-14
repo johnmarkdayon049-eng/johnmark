@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-labelledby="kzTitle kzDesc">
+  <title id="kzTitle">Kilometer Zero project cover</title>
+  <desc id="kzDesc">A stylised sunrise over a flat highway that runs toward a distant horizon between blue mountains.</desc>
+  <defs>
+    <linearGradient id="kzSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#20315a"/>
+      <stop offset="46%" stop-color="#8b5570"/>
+      <stop offset="72%" stop-color="#d97a5e"/>
+      <stop offset="100%" stop-color="#f5cc94"/>
+    </linearGradient>
+    <linearGradient id="kzRoad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a4850"/>
+      <stop offset="100%" stop-color="#1d1c22"/>
+    </linearGradient>
+    <linearGradient id="kzSun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff3d4"/>
+      <stop offset="100%" stop-color="#f6b96b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#kzSky)"/>
+  <circle cx="1075" cy="566" r="132" fill="url(#kzSun)"/>
+  <circle cx="1075" cy="566" r="196" fill="#ffd79a" opacity=".14"/>
+
+  <!-- clouds -->
+  <g fill="#20315a" opacity=".28">
+    <rect x="120" y="300" width="420" height="16" rx="8"/>
+    <rect x="212" y="342" width="250" height="12" rx="6"/>
+    <rect x="980" y="238" width="360" height="14" rx="7"/>
+    <rect x="1090" y="276" width="200" height="10" rx="5"/>
+  </g>
+
+  <!-- mountains -->
+  <polygon points="0,566 220,436 400,540 560,470 700,566" fill="#2b3a5c"/>
+  <polygon points="900,566 1060,486 1210,546 1380,452 1600,566" fill="#24314f"/>
+
+  <!-- fields -->
+  <rect y="566" width="1600" height="434" fill="#3a4a3c"/>
+  <path d="M0 620h1600v20H0zM0 700h1600v14H0z" fill="#334233" opacity=".7"/>
+
+  <!-- road -->
+  <polygon points="742,566 858,566 1600,1000 0,1000" fill="url(#kzRoad)"/>
+  <polygon points="742,566 760,566 300,1000 0,1000" fill="#5c5760" opacity=".5"/>
+  <!-- centre dashes in perspective -->
+  <g fill="#f0e4c8">
+    <polygon points="794,600 806,600 812,646 788,646"/>
+    <polygon points="789,676 811,676 822,754 778,754"/>
+    <polygon points="781,796 819,796 838,912 762,912"/>
+    <polygon points="768,960 832,960 852,1000 748,1000"/>
+  </g>
+  <!-- edge lines -->
+  <polygon points="742,566 750,566 60,1000 0,1000" fill="#e8dcc2" opacity=".55"/>
+  <polygon points="850,566 858,566 1600,1000 1540,1000" fill="#e8dcc2" opacity=".55"/>
+
+  <!-- posts -->
+  <g fill="#1b2436">
+    <rect x="654" y="530" width="10" height="58"/>
+    <rect x="560" y="512" width="9" height="72"/>
+    <rect x="430" y="494" width="8" height="86"/>
+    <rect x="236" y="474" width="7" height="98"/>
+    <rect x="936" y="530" width="10" height="58"/>
+    <rect x="1030" y="512" width="9" height="72"/>
+    <rect x="1160" y="494" width="8" height="86"/>
+    <rect x="1350" y="474" width="7" height="98"/>
+  </g>
+
+  <!-- milestone -->
+  <g>
+    <rect x="1150" y="846" width="96" height="130" rx="4" fill="#f4efe2"/>
+    <rect x="1150" y="846" width="96" height="24" rx="4" fill="#c8442c"/>
+    <text x="1198" y="924" font-family="Georgia, serif" font-size="40" fill="#1b2a44" text-anchor="middle">0</text>
+    <text x="1198" y="954" font-family="Consolas, monospace" font-size="15" fill="#1b2a44" text-anchor="middle" letter-spacing="2">KM</text>
+  </g>
+
+  <g font-family="Consolas, monospace" fill="#f4efe2">
+    <text x="64" y="96" font-size="20" letter-spacing="6" opacity=".8">ACADEMIC PROJECT · UNITY · 2025</text>
+    <text x="1536" y="96" font-size="20" letter-spacing="4" text-anchor="end" opacity=".6">02 / 04</text>
+  </g>
+</svg>

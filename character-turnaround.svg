@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200" role="img" aria-labelledby="ctTitle ctDesc">
+  <title id="ctTitle">Character turnaround sheet</title>
+  <desc id="ctDesc">A character design sheet with three flat vector mannequin poses labelled front, side and back, plus a colour palette.</desc>
+  <rect width="1600" height="1200" fill="#efe8dd"/>
+
+  <g stroke="#d9d0c0" stroke-width="2">
+    <path d="M0 300h1600M0 600h1600M0 900h1600"/>
+    <path d="M533 0v1200M1066 0v1200"/>
+  </g>
+
+  <text x="80" y="130" font-family="Georgia, serif" font-size="62" fill="#171a1c">Turnaround study</text>
+  <text x="84" y="182" font-family="Consolas, monospace" font-size="22" letter-spacing="6" fill="#c8442c">FRONT · SIDE · BACK</text>
+
+  <!-- front -->
+  <g transform="translate(266,0)">
+    <circle cx="0" cy="330" r="86" fill="#e8bfa0"/>
+    <path d="M-86 314c0-64 38-100 86-100s86 36 86 100c-10-36-26-52-42-56-28 16-72 14-98-4-14 8-26 26-32 60z" fill="#171a1c"/>
+    <path d="M-70 470h140l26 250H-96z" fill="#1e4d40"/>
+    <path d="M0 470l-30 34 30 26 30-26z" fill="#f6f2ea"/>
+    <rect x="-76" y="716" width="58" height="200" rx="18" fill="#1b2a44"/>
+    <rect x="18" y="716" width="58" height="200" rx="18" fill="#1b2a44"/>
+    <rect x="-86" y="900" width="74" height="24" rx="8" fill="#171a1c"/>
+    <rect x="12" y="900" width="74" height="24" rx="8" fill="#171a1c"/>
+    <rect x="-118" y="490" width="44" height="200" rx="20" fill="#e8bfa0"/>
+    <rect x="74" y="490" width="44" height="200" rx="20" fill="#e8bfa0"/>
+    <text x="0" y="1010" font-family="Consolas, monospace" font-size="22" letter-spacing="4" fill="#5d6469" text-anchor="middle">FRONT</text>
+  </g>
+
+  <!-- side -->
+  <g transform="translate(800,0)">
+    <circle cx="0" cy="330" r="84" fill="#e8bfa0"/>
+    <path d="M-84 330c-6-70 34-114 84-114s90 44 84 114c-12-44-28-62-44-66-28 12-70 12-92 0-14 6-26 26-32 66z" fill="#171a1c"/>
+    <path d="M-58 470h110l18 250H-76z" fill="#1e4d40"/>
+    <rect x="-54" y="716" width="62" height="200" rx="20" fill="#1b2a44"/>
+    <rect x="14" y="716" width="62" height="200" rx="20" fill="#1b2a44"/>
+    <rect x="-64" y="900" width="76" height="24" rx="8" fill="#171a1c"/>
+    <rect x="14" y="900" width="76" height="24" rx="8" fill="#171a1c"/>
+    <rect x="-4" y="492" width="46" height="200" rx="20" fill="#e8bfa0"/>
+    <text x="0" y="1010" font-family="Consolas, monospace" font-size="22" letter-spacing="4" fill="#5d6469" text-anchor="middle">SIDE</text>
+  </g>
+
+  <!-- back -->
+  <g transform="translate(1333,0)">
+    <circle cx="0" cy="330" r="86" fill="#171a1c"/>
+    <path d="M-76 480h152l24 240H-100z" fill="#1e4d40"/>
+    <path d="M0 480v240" stroke="#153a30" stroke-width="3"/>
+    <rect x="-76" y="716" width="58" height="200" rx="18" fill="#1b2a44"/>
+    <rect x="18" y="716" width="58" height="200" rx="18" fill="#1b2a44"/>
+    <rect x="-86" y="900" width="74" height="24" rx="8" fill="#171a1c"/>
+    <rect x="12" y="900" width="74" height="24" rx="8" fill="#171a1c"/>
+    <rect x="-118" y="490" width="44" height="200" rx="20" fill="#e8bfa0"/>
+    <rect x="74" y="490" width="44" height="200" rx="20" fill="#e8bfa0"/>
+    <text x="0" y="1010" font-family="Consolas, monospace" font-size="22" letter-spacing="4" fill="#5d6469" text-anchor="middle">BACK</text>
+  </g>
+
+  <!-- palette -->
+  <g transform="translate(80,1080)">
+    <text x="0" y="-14" font-family="Consolas, monospace" font-size="18" letter-spacing="4" fill="#5d6469">PALETTE</text>
+    <rect x="0" y="0" width="70" height="56" fill="#e8bfa0"/>
+    <rect x="76" y="0" width="70" height="56" fill="#171a1c"/>
+    <rect x="152" y="0" width="70" height="56" fill="#1e4d40"/>
+    <rect x="228" y="0" width="70" height="56" fill="#1b2a44"/>
+    <rect x="304" y="0" width="70" height="56" fill="#c8442c"/>
+    <rect x="380" y="0" width="70" height="56" fill="#f6f2ea" stroke="#d9d0c0" stroke-width="2"/>
+  </g>
+  <text x="1520" y="1136" font-family="Consolas, monospace" font-size="18" letter-spacing="4" fill="#5d6469" text-anchor="end">KRITA · 2026</text>
+</svg>

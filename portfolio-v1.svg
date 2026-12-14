@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-labelledby="pfTitle pfDesc">
+  <title id="pfTitle">Portfolio v1 project cover</title>
+  <desc id="pfDesc">An editorial layout study showing a large serif letter A, column guides, colour swatches and a small browser window.</desc>
+  <rect width="1600" height="1000" fill="#f6f2ea"/>
+
+  <!-- column guides -->
+  <g stroke="#ded7c8" stroke-width="2">
+    <path d="M110 0v1000M290 0v1000M470 0v1000M650 0v1000M830 0v1000M1010 0v1000M1190 0v1000M1370 0v1000M1550 0v1000"/>
+    <path d="M0 120h1600M0 300h1600M0 480h1600M0 660h1600M0 840h1600"/>
+  </g>
+
+  <text x="96" y="700" font-family="Georgia, 'Times New Roman', serif" font-size="520" fill="#171a1c">Aa</text>
+  <text x="96" y="150" font-family="Consolas, monospace" font-size="22" letter-spacing="6" fill="#c8442c">TYPE SPECIMEN</text>
+
+  <!-- swatches -->
+  <g>
+    <rect x="1000" y="122" width="120" height="120" fill="#f6f2ea" stroke="#d8d0c0" stroke-width="2"/>
+    <rect x="1130" y="122" width="120" height="120" fill="#171a1c"/>
+    <rect x="1260" y="122" width="120" height="120" fill="#c8442c"/>
+    <rect x="1390" y="122" width="120" height="120" fill="#1e4d40"/>
+    <g font-family="Consolas, monospace" font-size="15" fill="#5d6469">
+      <text x="1000" y="270">#F6F2EA</text>
+      <text x="1130" y="270">#171A1C</text>
+      <text x="1260" y="270">#C8442C</text>
+      <text x="1390" y="270">#1E4D40</text>
+    </g>
+  </g>
+
+  <!-- browser mock -->
+  <g>
+    <rect x="960" y="392" width="560" height="420" rx="12" fill="#ffffff" stroke="#171a1c" stroke-width="3"/>
+    <rect x="960" y="392" width="560" height="52" rx="12" fill="#171a1c"/>
+    <rect x="960" y="432" width="560" height="12" fill="#171a1c"/>
+    <circle cx="992" cy="418" r="7" fill="#c8442c"/>
+    <circle cx="1014" cy="418" r="7" fill="#d9b23c"/>
+    <circle cx="1036" cy="418" r="7" fill="#4b7d55"/>
+    <rect x="1060" y="408" width="200" height="20" rx="10" fill="#3a3f45"/>
+    <g fill="#ded7c8">
+      <rect x="1000" y="486" width="330" height="22" rx="4"/>
+      <rect x="1000" y="524" width="230" height="22" rx="4"/>
+      <rect x="1000" y="586" width="140" height="96" rx="6"/>
+      <rect x="1156" y="586" width="140" height="96" rx="6"/>
+      <rect x="1312" y="586" width="140" height="96" rx="6"/>
+    </g>
+    <rect x="1000" y="720" width="120" height="34" rx="17" fill="#c8442c"/>
+  </g>
+
+  <g font-family="Consolas, monospace">
+    <text x="96" y="906" font-size="20" letter-spacing="6" fill="#5d6469">HAND-WRITTEN HTML · EXTERNAL CSS · NO JAVASCRIPT</text>
+    <text x="96" y="948" font-size="20" letter-spacing="6" fill="#5d6469">FRAUNCES · INTER · IBM PLEX MONO</text>
+    <text x="1536" y="948" font-size="20" letter-spacing="4" text-anchor="end" fill="#5d6469">04 / 04</text>
+  </g>
+  <rect x="0" y="860" width="1600" height="3" fill="#171a1c"/>
+</svg>

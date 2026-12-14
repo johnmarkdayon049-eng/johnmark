@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200" role="img" aria-labelledby="jpTitle jpDesc">
+  <title id="jpTitle">Sari-Sari Shift game jam poster</title>
+  <desc id="jpDesc">A bold red and cream poster with the words Sari-Sari Shift in large serif type, a cream sun shape and small jam credit lines.</desc>
+  <rect width="1600" height="1200" fill="#c8442c"/>
+
+  <!-- shapes -->
+  <circle cx="1230" cy="300" r="300" fill="#f6f2ea"/>
+  <circle cx="1230" cy="300" r="190" fill="#c8442c"/>
+  <circle cx="1230" cy="300" r="120" fill="#f0d9b5"/>
+  <path d="M0 900h1600v300H0z" fill="#1b2a44"/>
+  <g fill="#f0ad4e">
+    <rect x="90" y="150" width="26" height="26"/>
+    <rect x="130" y="110" width="26" height="26"/>
+    <rect x="130" y="190" width="26" height="26"/>
+    <rect x="170" y="150" width="26" height="26"/>
+    <rect x="90" y="230" width="26" height="26"/>
+    <rect x="170" y="230" width="26" height="26"/>
+  </g>
+
+  <text x="86" y="130" font-family="Consolas, monospace" font-size="24" letter-spacing="8" fill="#f6f2ea">48H GAME JAM · 2025</text>
+
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#f6f2ea">
+    <text x="80" y="560" font-size="230" letter-spacing="-6">SARI-SARI</text>
+    <text x="80" y="790" font-size="230" letter-spacing="-6" fill="#f0d9b5">SHIFT</text>
+  </g>
+
+  <path d="M80 850h1440" stroke="#f6f2ea" stroke-width="6"/>
+
+  <g font-family="Consolas, monospace" fill="#f6f2ea">
+    <text x="80" y="1000" font-size="26" letter-spacing="4">RUN THE CORNER STORE. SURVIVE THE NIGHT SHIFT.</text>
+    <text x="80" y="1060" font-size="20" letter-spacing="5" opacity=".8">TEAM OF FOUR · THEME: SMALL HOURS</text>
+    <text x="1520" y="1120" font-size="20" letter-spacing="4" text-anchor="end" opacity=".8">GODOT 4 · ASEPRITE</text>
+  </g>
+
+  <g transform="translate(1380,1020)" stroke="#f0ad4e" stroke-width="6" fill="none">
+    <rect x="0" y="0" width="26" height="26"/>
+    <rect x="34" y="0" width="26" height="26"/>
+    <rect x="0" y="34" width="26" height="26"/>
+    <rect x="34" y="34" width="26" height="26" fill="#f0ad4e"/>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-labelledby="hsTitle hsDesc">
+  <title id="hsTitle">Hollow Signal project cover</title>
+  <desc id="hsDesc">A dark wireframe corridor drawn in perspective, ending in a small doorway with a vermilion glow.</desc>
+  <defs>
+    <radialGradient id="hsGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff6a3d" stop-opacity=".85"/>
+      <stop offset="45%" stop-color="#c8442c" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#c8442c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hsVignette" cx="50%" cy="48%" r="62%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity=".72"/>
+    </radialGradient>
+    <linearGradient id="hsFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132529"/>
+      <stop offset="100%" stop-color="#070f12"/>
+    </linearGradient>
+    <pattern id="hsScan" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="2" fill="#dff3f5" opacity=".06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#080f12"/>
+  <polygon points="0,0 700,432 900,432 1600,0" fill="#16282e"/>
+  <polygon points="0,0 700,432 700,568 0,1000" fill="#0f1e23"/>
+  <polygon points="1600,0 900,432 900,568 1600,1000" fill="#0c181d"/>
+  <polygon points="0,1000 700,568 900,568 1600,1000" fill="url(#hsFloor)"/>
+
+  <!-- corridor ribs -->
+  <g fill="none" stroke="#2b464e" stroke-width="2" opacity=".55">
+    <path d="M560 344h480M512 300v400M1088 300v400M430 240h740"/>
+    <path d="M700 432V568M900 432V568"/>
+  </g>
+
+  <!-- far doorway -->
+  <rect x="740" y="452" width="120" height="116" fill="#040a0c"/>
+  <rect x="740" y="452" width="120" height="116" fill="none" stroke="#3a5a63" stroke-width="2" opacity=".7"/>
+  <rect x="736" y="440" width="128" height="10" fill="#c8442c" opacity=".8"/>
+
+  <!-- glow -->
+  <ellipse cx="800" cy="540" rx="430" ry="330" fill="url(#hsGlow)"/>
+  <ellipse cx="800" cy="512" rx="34" ry="26" fill="#ffd9c2" opacity=".75"/>
+
+  <!-- floor reflections -->
+  <g fill="#ff8a5c" opacity=".14">
+    <polygon points="748,620 852,620 940,1000 660,1000"/>
+    <polygon points="700,640 760,640 700,1000 560,1000"/>
+  </g>
+
+  <rect width="1600" height="1000" fill="url(#hsScan)"/>
+  <rect width="1600" height="1000" fill="url(#hsVignette)"/>
+
+  <g font-family="Consolas, monospace" fill="#8fb3ba">
+    <text x="64" y="912" font-size="42" letter-spacing="14" fill="#d9eef1">HOLLOW SIGNAL</text>
+    <text x="66" y="952" font-size="20" letter-spacing="6" opacity=".75">GODOT 4 · 2D PUZZLE HORROR · VERTICAL SLICE</text>
+    <text x="1536" y="80" font-size="20" letter-spacing="4" text-anchor="end" opacity=".65">01 / 04</text>
+  </g>
+</svg>

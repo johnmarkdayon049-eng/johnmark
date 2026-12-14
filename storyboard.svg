@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200" role="img" aria-labelledby="sbTitle sbDesc">
+  <title id="sbTitle">Storyboard sequence for Hollow Signal</title>
+  <desc id="sbDesc">Four storyboard frames in ink and cream showing a wide shot, a close-up, an over-the-shoulder view and a closing shot with camera arrows.</desc>
+  <rect width="1600" height="1200" fill="#f6f2ea"/>
+
+  <text x="70" y="96" font-family="Consolas, monospace" font-size="20" letter-spacing="6" fill="#c8442c">SEQUENCE 04 · THE LANTERN</text>
+  <text x="1530" y="96" font-family="Consolas, monospace" font-size="20" letter-spacing="4" fill="#5d6469" text-anchor="end">SHEET 2 OF 3</text>
+
+  <!-- frame 1 -->
+  <g>
+    <rect x="70" y="140" width="710" height="460" fill="#efe8dd" stroke="#171a1c" stroke-width="3"/>
+    <path d="M70 480h710" stroke="#171a1c" stroke-width="3"/>
+    <path d="M140 480 300 380h230l160 100z" fill="#d9d0c0"/>
+    <rect x="330" y="330" width="130" height="130" fill="#171a1c"/>
+    <rect x="360" y="360" width="70" height="70" fill="#c8442c" opacity=".8"/>
+    <circle cx="580" cy="470" r="14" fill="#171a1c"/>
+    <path d="M250 250h210" stroke="#c8442c" stroke-width="3" stroke-dasharray="8 7"/>
+    <path d="M460 250l-18-10v20z" fill="#c8442c"/>
+    <text x="86" y="172" font-family="Consolas, monospace" font-size="16" letter-spacing="3" fill="#5d6469">1 · WIDE</text>
+  </g>
+  <text x="70" y="640" font-family="Consolas, monospace" font-size="18" fill="#5d6469">Corridor. Lantern light at the far door.</text>
+
+  <!-- frame 2 -->
+  <g>
+    <rect x="820" y="140" width="710" height="460" fill="#efe8dd" stroke="#171a1c" stroke-width="3"/>
+    <circle cx="1175" cy="380" r="150" fill="none" stroke="#171a1c" stroke-width="3"/>
+    <circle cx="1120" cy="350" r="14" fill="#171a1c"/>
+    <circle cx="1230" cy="350" r="14" fill="#171a1c"/>
+    <path d="M1120 430q55 34 110 0" fill="none" stroke="#171a1c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1000 250 1075 310M1350 250 1275 310" stroke="#5d6469" stroke-width="3"/>
+    <text x="836" y="172" font-family="Consolas, monospace" font-size="16" letter-spacing="3" fill="#5d6469">2 · CLOSE</text>
+  </g>
+  <text x="820" y="640" font-family="Consolas, monospace" font-size="18" fill="#5d6469">She hears it too — a second set of footsteps.</text>
+
+  <!-- frame 3 -->
+  <g>
+    <rect x="70" y="700" width="710" height="440" fill="#efe8dd" stroke="#171a1c" stroke-width="3"/>
+    <path d="M70 1060h710l-190-180H260z" fill="#d9d0c0"/>
+    <path d="M200 900c60-120 260-120 330 0l-40 40c-50-80-200-80-250 0z" fill="#171a1c"/>
+    <rect x="380" y="760" width="90" height="150" rx="40" fill="#c8442c" opacity=".85"/>
+    <path d="M600 830h80M680 830l-18-9v18z" fill="#c8442c" stroke="#c8442c" stroke-width="3"/>
+    <text x="86" y="732" font-family="Consolas, monospace" font-size="16" letter-spacing="3" fill="#5d6469">3 · OVER SHOULDER</text>
+  </g>
+  <text x="70" y="1180" font-family="Consolas, monospace" font-size="18" fill="#5d6469">Player steps into the room. Lantern drops.</text>
+
+  <!-- frame 4 -->
+  <g>
+    <rect x="820" y="700" width="710" height="440" fill="#171a1c" stroke="#171a1c" stroke-width="3"/>
+    <circle cx="1175" cy="920" r="120" fill="#0b1417"/>
+    <circle cx="1175" cy="920" r="60" fill="#c8442c" opacity=".65"/>
+    <path d="M1050 1040c40-90 210-90 250 0" fill="none" stroke="#3b6169" stroke-width="4"/>
+    <g stroke="#f0ad4e" stroke-width="3" fill="none" opacity=".8">
+      <path d="M900 780h80M900 780l18-9v18zM1450 1060h-80M1450 1060l-18-9v18z"/>
+    </g>
+    <text x="836" y="732" font-family="Consolas, monospace" font-size="16" letter-spacing="3" fill="#8b939b">4 · CUT TO BLACK</text>
+  </g>
+  <text x="820" y="1180" font-family="Consolas, monospace" font-size="18" fill="#5d6469">Only the light stays. End of build.</text>
+</svg>

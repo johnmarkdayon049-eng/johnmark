@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<!--
+  ============================================================================
+  BSEMC PERSONAL PORTFOLIO — EDIT BEFORE PUBLISHING
+  ----------------------------------------------------------------------------
+  This page is written with sample content so the layout and structure are
+  complete. Replace the following with your own, accurate information:
+
+    1. School name           -> .hero-role, .about-copy (a sample school is used
+                                below — replace it with your own)
+    2. Email address         -> #contact .contact-mail (currently a placeholder)
+    3. Profile links         -> #contact .contact-links (GitHub, itch.io,
+                                ArtStation, LinkedIn) — point them at YOUR pages
+    4. Projects and artwork  -> .project articles and .work figures, plus the
+                                matching files in assets/ and the lightboxes
+    5. Footer date           -> .footer-legal
+
+  Name and year level are already set to John Mark Dayon, BSEMC 2nd Year.
+
+  Keep the alt text accurate whenever you swap an image. Replace `#works`
+  close links only if you move the gallery to a different section id.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>John Mark Dayon — BSEMC Student, Game Development</title>
+  <meta name="description" content="Portfolio of John Mark Dayon, a BSEMC student specialising in game development: projects, original artwork, and the tools behind them.">
+  <meta name="theme-color" content="#f6f2ea">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300..700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">JD</span>
+        <span class="brand-name">
+          John Mark Dayon
+          <span class="brand-sub">Game development · BSEMC</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Portfolio sections">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#works">Creative works</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="header-cta" href="#contact">Get in touch</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HOME ================= -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="status-pill">
+            <span class="dot" aria-hidden="true"></span>
+            Open to internships
+          </p>
+
+          <h1>John Mark<br>Dayon</h1>
+
+          <p class="hero-role">
+            <strong>BSEMC Student — Game Development</strong>
+            <span>FEU Institute of Technology · 2nd Year</span>
+          </p>
+
+          <p class="hero-lede">
+            I build small, strange games and the systems that hold them together.
+            Lately I have been making corridors that feel too long, corner shops at
+            closing time, and the quiet mechanics in between.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn" href="#works">Creative works</a>
+          </div>
+        </div>
+
+        <figure class="hero-portrait">
+          <div class="portrait-frame">
+            <img src="assets/profile/avatar.svg"
+                 width="600" height="600"
+                 alt="Illustrated portrait of John Mark Dayon: dark hair, round glasses, navy shirt, against a cream background with a red circle.">
+          </div>
+          <figcaption>Original avatar illustration · vector · 2026</figcaption>
+        </figure>
+      </div>
+
+      <div class="wrap">
+        <dl class="hero-facts">
+          <div>
+            <dt>Program</dt>
+            <dd>BS Entertainment and Multimedia Computing</dd>
+          </div>
+          <div>
+            <dt>Focus</dt>
+            <dd>Gameplay systems, 2D level design</dd>
+          </div>
+          <div>
+            <dt>Year level</dt>
+            <dd>2nd Year</dd>
+          </div>
+          <div>
+            <dt>Currently</dt>
+            <dd>Building <em>Hollow Signal</em></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span class="ticker-set">
+          <span>Godot 4</span><span>GDScript</span><span>Unity</span><span>C#</span>
+          <span>Blender</span><span>Aseprite</span><span>Krita</span><span>Figma</span>
+          <span>Git &amp; GitHub</span><span>HTML &amp; CSS</span><span>Level design</span>
+        </span>
+        <span class="ticker-set">
+          <span>Godot 4</span><span>GDScript</span><span>Unity</span><span>C#</span>
+          <span>Blender</span><span>Aseprite</span><span>Krita</span><span>Figma</span>
+          <span>Git &amp; GitHub</span><span>HTML &amp; CSS</span><span>Level design</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-no">01</p>
+          <h2>About me</h2>
+          <p class="section-lede">
+            Second-year BSEMC student on the game development track.
+            I build the room before I write the story.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lede">
+              I am John Mark, a second-year Entertainment and Multimedia Computing
+              student at FEU Institute of Technology. Most of what I make starts with a small
+              question: what would this corridor feel like if the lights were out? What
+              happens if the player can only carry one thing at a time? I like designing
+              around a constraint, then building the systems that make it feel fair.
+            </p>
+            <p>
+              Godot is where I work fastest, so it is where most of my prototypes live.
+              My projects tend toward 2D games with a strong sense of place — flooded
+              hallways, a sari-sari store at 2 a.m., a highway that does not end — and
+              the small interactions that make those places feel lived in. I also draw
+              and animate my own assets, which means the art and the code argue with
+              each other until they agree on something.
+            </p>
+            <p>
+              Right now I am learning 3D level blockouts in Blender, shader basics, and
+              how to scope a project small enough to actually finish it. After
+              graduation I want to join a small team where design and technical work sit
+              in the same chair — ideally on games that are a little eerie and a little
+              funny at the same time.
+            </p>
+
+            <p class="honesty-note">
+              Everything listed on this site is work I have done in coursework or in my
+              own time. Tools I have only read about are not on the list.
+            </p>
+          </div>
+
+          <aside class="now-card reveal" aria-labelledby="now-title">
+            <h3 id="now-title">Currently</h3>
+            <ul>
+              <li>
+                <span class="now-label">Building</span>
+                <span class="now-value"><em>Hollow Signal</em>, a 2D puzzle-horror vertical slice</span>
+              </li>
+              <li>
+                <span class="now-label">Learning</span>
+                <span class="now-value">Blender blockouts, shader graphs, Unreal Engine 5 basics</span>
+              </li>
+              <li>
+                <span class="now-label">Reading</span>
+                <span class="now-value">Level design breakdowns and postmortems from small studios</span>
+              </li>
+              <li>
+                <span class="now-label">Looking for</span>
+                <span class="now-value">An internship in gameplay or level design</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+
+        <div class="principles">
+          <div class="principle reveal">
+            <p class="principle-no">i.</p>
+            <h3>Constraint first</h3>
+            <p>A limit that the player can feel is more interesting than a system they can ignore.</p>
+          </div>
+          <div class="principle reveal">
+            <p class="principle-no">ii.</p>
+            <h3>Space before story</h3>
+            <p>If the room is not convincing on its own, no amount of dialogue will save it.</p>
+          </div>
+          <div class="principle reveal">
+            <p class="principle-no">iii.</p>
+            <h3>Finish small things</h3>
+            <p>A finished ten-minute game teaches more than an unfinished masterpiece.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-no">02</p>
+          <h2>Skills &amp; tools</h2>
+          <p class="section-lede">
+            No percentages and no fake proficiency bars — just what I can do unaided
+            today, and what I am still practising.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card skill-card--solid reveal">
+            <header>
+              <span class="skill-dot" aria-hidden="true"></span>
+              <h3>Comfortable</h3>
+              <p>I can start and finish work here without help.</p>
+            </header>
+            <ul class="chips">
+              <li>Godot 4</li>
+              <li>GDScript</li>
+              <li>2D level layout</li>
+              <li>Krita</li>
+              <li>Aseprite</li>
+              <li>HTML &amp; CSS</li>
+              <li>Git &amp; GitHub</li>
+              <li>Playtesting &amp; balancing</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <header>
+              <span class="skill-dot" aria-hidden="true"></span>
+              <h3>Practising</h3>
+              <p>I can work here with a reference open.</p>
+            </header>
+            <ul class="chips">
+              <li>Unity</li>
+              <li>C#</li>
+              <li>Blender modelling</li>
+              <li>Level blockouts</li>
+              <li>Figma</li>
+              <li>UI mockups</li>
+              <li>Sound editing (Audacity)</li>
+              <li>Environmental storytelling</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <header>
+              <span class="skill-dot" aria-hidden="true"></span>
+              <h3>Learning</h3>
+              <p>Coursework or tutorials, not yet shipped.</p>
+            </header>
+            <ul class="chips">
+              <li>Unreal Engine 5</li>
+              <li>Shader graphs</li>
+              <li>3D animation</li>
+              <li>PHP &amp; MySQL</li>
+              <li>Automated testing</li>
+              <li>AI-assisted development</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="toolbelt reveal">
+          <h3>Tools I reach for</h3>
+          <ul>
+            <li>Godot</li>
+            <li>Unity</li>
+            <li>VS Code</li>
+            <li>OpenCode</li>
+            <li>Blender</li>
+            <li>Aseprite</li>
+            <li>Krita</li>
+            <li>Figma</li>
+            <li>Audacity</li>
+            <li>GitHub</li>
+            <li>Trello</li>
+            <li>Notion</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-no">03</p>
+          <h2>Projects</h2>
+          <p class="section-lede">
+            Four builds: two finished, one ongoing, and one you are reading. Each entry
+            says plainly what I made and what I did not.
+          </p>
+        </div>
+
+        <div class="projects">
+
+          <article class="project">
+            <div class="project-media">
+              <img src="assets/projects/hollow-signal.svg"
+                   width="1600" height="1000" loading="lazy"
+                   alt="Cover art for Hollow Signal: a dark corridor in perspective ending in a doorway lit by a red-orange glow.">
+              <p class="project-caption">Cover art — original vector illustration, 2026</p>
+            </div>
+            <div class="project-body">
+              <p class="project-kicker">Project 01 · 2D puzzle horror · Godot 4</p>
+              <h3>Hollow Signal</h3>
+              <p class="project-desc">
+                A short top-down horror game set in a flooded apartment block. The player
+                has one lantern, a radio that only receives in the dark, and no way to
+                fight back. Every floor is a small puzzle about light and sound: whatever
+                you illuminate can also see you.
+              </p>
+              <dl class="project-meta">
+                <div>
+                  <dt>My role</dt>
+                  <dd>Solo developer — systems design, GDScript, level layout, and sound placement.</dd>
+                </div>
+                <div>
+                  <dt>Tools</dt>
+                  <dd>Godot 4, GDScript, Aseprite, Audacity</dd>
+                </div>
+                <div>
+                  <dt>Status</dt>
+                  <dd><span class="status status--ongoing">Ongoing</span> Playable vertical slice of the first three floors.</dd>
+                </div>
+              </dl>
+              <p class="project-link">
+                No public build yet — the repository stays private while the project is
+                graded. A playable build will go up on itch.io when the slice is stable.
+              </p>
+            </div>
+          </article>
+
+          <article class="project project--flip">
+            <div class="project-media">
+              <img src="assets/projects/kilometer-zero.svg"
+                   width="1600" height="1000" loading="lazy"
+                   alt="Cover art for Kilometer Zero: a stylised sunrise over an empty highway with a milestone marked zero in the foreground.">
+              <p class="project-caption">Cover art — original vector illustration, 2025</p>
+            </div>
+            <div class="project-body">
+              <p class="project-kicker">Project 02 · First-person exploration · Unity</p>
+              <h3>Kilometer Zero</h3>
+              <p class="project-desc">
+                A ten-minute walk down a provincial highway at sunrise. There are no
+                enemies and no fail state — only a road, a handful of roadside details,
+                and a radio that slowly explains why you are walking. It was built as an
+                exercise in pacing: how much can be told without a single cutscene?
+              </p>
+              <dl class="project-meta">
+                <div>
+                  <dt>My role</dt>
+                  <dd>Level designer and scripter on a team of three. I built the road segment, placed every environmental detail, and wrote the interaction and subtitle systems. The vehicle model was made by a teammate.</dd>
+                </div>
+                <div>
+                  <dt>Tools</dt>
+                  <dd>Unity, C#, ProBuilder, Blender</dd>
+                </div>
+                <div>
+                  <dt>Status</dt>
+                  <dd><span class="status status--done">Completed</span> Academic project, 2025. Course submission only.</dd>
+                </div>
+              </dl>
+              <p class="project-link">
+                The build was submitted privately for grading, so there is no public link.
+                Ask me for a walkthrough and I will send the recording.
+              </p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-media">
+              <img src="assets/projects/sari-sari-shift.svg"
+                   width="1600" height="1000" loading="lazy"
+                   alt="Flat illustration of a corner shop with a red and cream striped awning, three stocked shelves, and a wooden counter.">
+              <p class="project-caption">Cover art — original vector illustration, 2025</p>
+            </div>
+            <div class="project-body">
+              <p class="project-kicker">Project 03 · 48-hour game jam · Godot 4</p>
+              <h3>Sari-Sari Shift</h3>
+              <p class="project-desc">
+                A tiny shop-management game made in one weekend. You run a sari-sari store
+                from 8 p.m. to 5 a.m., serve increasingly odd customers, and decide what to
+                hide behind the counter when the inspector knocks. Our team of four picked
+                the theme "small hours" and ran with it.
+              </p>
+              <dl class="project-meta">
+                <div>
+                  <dt>My role</dt>
+                  <dd>Gameplay programmer and pixel artist. I built the serving loop, the customer queue, and every sprite and tile in the build.</dd>
+                </div>
+                <div>
+                  <dt>Tools</dt>
+                  <dd>Godot 4, GDScript, Aseprite</dd>
+                </div>
+                <div>
+                  <dt>Status</dt>
+                  <dd><span class="status status--done">Completed</span> Jam entry, 2025. Build needs a cleanup pass before it is public.</dd>
+                </div>
+              </dl>
+              <p class="project-link">
+                The tileset from this project is in
+                <a href="#works">creative works</a> — the whole game fits in one 32-colour palette.
+              </p>
+            </div>
+          </article>
+
+          <article class="project project--flip">
+            <div class="project-media">
+              <img src="assets/projects/portfolio-v1.svg"
+                   width="1600" height="1000" loading="lazy"
+                   alt="Layout study for this portfolio: a large serif letter A, column guides, four colour swatches, and a small browser mockup.">
+              <p class="project-caption">Layout study — built from the same stylesheet as this page</p>
+            </div>
+            <div class="project-body">
+              <p class="project-kicker">Project 04 · Static site · HTML &amp; CSS</p>
+              <h3>Portfolio v1</h3>
+              <p class="project-desc">
+                The site you are on. It is designed as something to read rather than a
+                template to skim: a type-led hero, project entries that keep their image
+                in view while you scroll the details, and a gallery that opens full size
+                without a line of JavaScript. I rebuilt it twice before the rhythm felt
+                right, which was the actual lesson.
+              </p>
+              <dl class="project-meta">
+                <div>
+                  <dt>My role</dt>
+                  <dd>Everything — content, structure, visual identity, artwork, and code.</dd>
+                </div>
+                <div>
+                  <dt>Tools</dt>
+                  <dd>HTML5, CSS (grid, custom properties, scroll-driven animation), hand-written SVG</dd>
+                </div>
+                <div>
+                  <dt>Status</dt>
+                  <dd><span class="status status--done">Live</span> Published on GitHub Pages, December 2026.</dd>
+                </div>
+              </dl>
+              <p class="project-link">
+                Source code, stylesheet, and every asset live in the same repository —
+                see the <a href="#contact">GitHub link in Contact</a>.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CREATIVE WORKS ================= -->
+    <section class="section" id="works">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-no">04</p>
+          <h2>Creative works</h2>
+          <p class="section-lede">
+            Original drawings, sprites, mockups and studies — most of them made for the
+            projects above. Select any piece to see it larger.
+          </p>
+        </div>
+
+        <div class="works-grid">
+
+          <figure class="work reveal">
+            <a class="work-frame" href="#work-1" aria-label="Open a larger view of Turnaround study">
+              <img src="assets/graphics/character-turnaround.svg"
+                   width="1600" height="1200" loading="lazy"
+                   alt="Character sheet showing the same figure from the front, side and back, with construction lines and a six-colour palette.">
+              <span class="work-zoom" aria-hidden="true">View piece</span>
+            </a>
+            <figcaption>
+              <h3>Turnaround study</h3>
+              <p class="work-meta">Character design · Krita · 2026</p>
+              <p class="work-desc">
+                Three-pose turnaround for the courier in Hollow Signal. The silhouette has
+                to stay readable at 64 pixels tall, which is why the coat is one solid
+                shape and the palette stops at six colours.
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="work reveal">
+            <a class="work-frame" href="#work-2" aria-label="Open a larger view of the Sari-Sari ground tiles">
+              <img src="assets/graphics/pixel-tileset.svg"
+                   width="1600" height="1200" loading="lazy"
+                   alt="Dark presentation board with six pixel-art tiles: grass, stone, water, timber, moss and path, plus a colour palette.">
+              <span class="work-zoom" aria-hidden="true">View piece</span>
+            </a>
+            <figcaption>
+              <h3>Sari-Sari ground tiles</h3>
+              <p class="work-meta">Pixel art / tileset · Aseprite · 2025</p>
+              <p class="work-desc">
+                A six-tile ground set for the jam build. Everything snaps to a 16×16 grid
+                and shares a 32-colour palette, so the tiles can be placed in almost any
+                order without a seam.
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="work reveal">
+            <a class="work-frame" href="#work-3" aria-label="Open a larger view of the level blockout">
+              <img src="assets/graphics/level-blockout.svg"
+                   width="1600" height="1200" loading="lazy"
+                   alt="Isometric massing study of a small level made of grey blocks, with one block highlighted in orange and a small axis gizmo.">
+              <span class="work-zoom" aria-hidden="true">View piece</span>
+            </a>
+            <figcaption>
+              <h3>Second floor blockout</h3>
+              <p class="work-meta">3D level design · Blender + Unity · 2026</p>
+              <p class="work-desc">
+                A greybox of Hollow Signal's second floor. I block out sightlines before
+                art: the corridor bends so the lantern always reveals the next room a beat
+                later than the player expects.
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="work reveal">
+            <a class="work-frame" href="#work-4" aria-label="Open a larger view of the inventory screen mockup">
+              <img src="assets/graphics/inventory-ui.svg"
+                   width="1600" height="1200" loading="lazy"
+                   alt="Dark game interface with an inventory panel, eight item slots, a lantern tooltip, a condition bar and a weight meter.">
+              <span class="work-zoom" aria-hidden="true">View piece</span>
+            </a>
+            <figcaption>
+              <h3>Inventory screen</h3>
+              <p class="work-meta">UI/UX mockup · Figma · 2026</p>
+              <p class="work-desc">
+                The inventory panel for Hollow Signal. It had to be readable at a glance in
+                a dark room, so the slots are large, the item name is set in serif, and only
+                the condition bar uses warm colour.
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="work reveal">
+            <a class="work-frame" href="#work-5" aria-label="Open a larger view of the jam poster">
+              <img src="assets/graphics/jam-poster.svg"
+                   width="1600" height="1200" loading="lazy"
+                   alt="Poster in cream and red with the words Sari-Sari Shift in large serif type and a cream circle behind the title.">
+              <span class="work-zoom" aria-hidden="true">View piece</span>
+            </a>
+            <figcaption>
+              <h3>Jam poster</h3>
+              <p class="work-meta">Poster design · Affinity Photo · 2025</p>
+              <p class="work-desc">
+                Promotional poster for Sari-Sari Shift, made in the last three hours of the
+                jam. Two colours, one big serif, and a sun that doubles as a store sign.
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="work reveal">
+            <a class="work-frame" href="#work-6" aria-label="Open a larger view of the lantern storyboard">
+              <img src="assets/graphics/storyboard.svg"
+                   width="1600" height="1200" loading="lazy"
+                   alt="Storyboard sheet with four sketched frames in ink and cream, showing a corridor, a close-up, an over-the-shoulder shot and a cut to black.">
+              <span class="work-zoom" aria-hidden="true">View piece</span>
+            </a>
+            <figcaption>
+              <h3>Lantern sequence</h3>
+              <p class="work-meta">Storyboard · Krita · 2026</p>
+              <p class="work-desc">
+                Four frames from the sequence that introduces the lantern. I draw each panel
+                to check where the eye lands before committing to animation.
+              </p>
+            </figcaption>
+          </figure>
+
+        </div>
+
+        <!-- CSS-only lightboxes: open with :target, close with #works -->
+        <div class="lightbox" id="work-1" role="dialog" aria-modal="true" aria-labelledby="work-1-title">
+          <a class="lightbox-backdrop" href="#works" aria-label="Close image viewer"></a>
+          <div class="lightbox-panel">
+            <div class="lightbox-media">
+              <img src="assets/graphics/character-turnaround.svg" width="1600" height="1200" alt="Character turnaround sheet with front, side and back views, construction lines and a colour palette.">
+            </div>
+            <div class="lightbox-copy">
+              <p class="kicker">Creative work · 01</p>
+              <h3 id="work-1-title">Turnaround study</h3>
+              <dl class="work-specs">
+                <div><dt>Type</dt><dd>Character design</dd></div>
+                <div><dt>Tool</dt><dd>Krita</dd></div>
+                <div><dt>Year</dt><dd>2026</dd></div>
+              </dl>
+              <p>
+                The courier from Hollow Signal, drawn at three angles before any sprite
+                work began. Keeping the coat as a single silhouette was the decision that
+                made the walk cycle readable at game scale.
+              </p>
+            </div>
+            <a class="lightbox-close" href="#works">
+              <span aria-hidden="true">×</span>
+              <span class="sr-only">Close image viewer</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lightbox" id="work-2" role="dialog" aria-modal="true" aria-labelledby="work-2-title">
+          <a class="lightbox-backdrop" href="#works" aria-label="Close image viewer"></a>
+          <div class="lightbox-panel">
+            <div class="lightbox-media">
+              <img src="assets/graphics/pixel-tileset.svg" width="1600" height="1200" alt="Six pixel-art ground tiles and a colour palette on a dark board.">
+            </div>
+            <div class="lightbox-copy">
+              <p class="kicker">Creative work · 02</p>
+              <h3 id="work-2-title">Sari-Sari ground tiles</h3>
+              <dl class="work-specs">
+                <div><dt>Type</dt><dd>Pixel art / tileset</dd></div>
+                <div><dt>Tool</dt><dd>Aseprite</dd></div>
+                <div><dt>Year</dt><dd>2025</dd></div>
+              </dl>
+              <p>
+                Six 16×16 ground tiles used across the whole jam build. Each tile was
+                tested against its neighbours in every direction before the set was
+                approved, which is why the seams disappear in play.
+              </p>
+            </div>
+            <a class="lightbox-close" href="#works">
+              <span aria-hidden="true">×</span>
+              <span class="sr-only">Close image viewer</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lightbox" id="work-3" role="dialog" aria-modal="true" aria-labelledby="work-3-title">
+          <a class="lightbox-backdrop" href="#works" aria-label="Close image viewer"></a>
+          <div class="lightbox-panel">
+            <div class="lightbox-media">
+              <img src="assets/graphics/level-blockout.svg" width="1600" height="1200" alt="Isometric grey blocks forming a level, with one highlighted block and an axis gizmo.">
+            </div>
+            <div class="lightbox-copy">
+              <p class="kicker">Creative work · 03</p>
+              <h3 id="work-3-title">Second floor blockout</h3>
+              <dl class="work-specs">
+                <div><dt>Type</dt><dd>3D level design</dd></div>
+                <div><dt>Tool</dt><dd>Blender + Unity</dd></div>
+                <div><dt>Year</dt><dd>2026</dd></div>
+              </dl>
+              <p>
+                A greybox pass for the apartment building. Blocks are sized to real
+                proportions so that the walk speed and the lantern radius can be tuned
+                before any textures exist.
+              </p>
+            </div>
+            <a class="lightbox-close" href="#works">
+              <span aria-hidden="true">×</span>
+              <span class="sr-only">Close image viewer</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lightbox" id="work-4" role="dialog" aria-modal="true" aria-labelledby="work-4-title">
+          <a class="lightbox-backdrop" href="#works" aria-label="Close image viewer"></a>
+          <div class="lightbox-panel">
+            <div class="lightbox-media">
+              <img src="assets/graphics/inventory-ui.svg" width="1600" height="1200" alt="Dark inventory interface mockup with item slots and status meters.">
+            </div>
+            <div class="lightbox-copy">
+              <p class="kicker">Creative work · 04</p>
+              <h3 id="work-4-title">Inventory screen</h3>
+              <dl class="work-specs">
+                <div><dt>Type</dt><dd>UI/UX mockup</dd></div>
+                <div><dt>Tool</dt><dd>Figma</dd></div>
+                <div><dt>Year</dt><dd>2026</dd></div>
+              </dl>
+              <p>
+                The panel was redrawn three times after playtests. Early versions had twelve
+                small slots; testers could not name a single item afterwards, so the grid
+                grew and the count dropped.
+              </p>
+            </div>
+            <a class="lightbox-close" href="#works">
+              <span aria-hidden="true">×</span>
+              <span class="sr-only">Close image viewer</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lightbox" id="work-5" role="dialog" aria-modal="true" aria-labelledby="work-5-title">
+          <a class="lightbox-backdrop" href="#works" aria-label="Close image viewer"></a>
+          <div class="lightbox-panel">
+            <div class="lightbox-media">
+              <img src="assets/graphics/jam-poster.svg" width="1600" height="1200" alt="Red and cream poster for Sari-Sari Shift with large serif lettering.">
+            </div>
+            <div class="lightbox-copy">
+              <p class="kicker">Creative work · 05</p>
+              <h3 id="work-5-title">Jam poster</h3>
+              <dl class="work-specs">
+                <div><dt>Type</dt><dd>Poster design</dd></div>
+                <div><dt>Tool</dt><dd>Affinity Photo</dd></div>
+                <div><dt>Year</dt><dd>2025</dd></div>
+              </dl>
+              <p>
+                The poster had to work as a 400-pixel thumbnail on the jam page, so the
+                title takes up more than half the canvas and the palette stays at two
+                colours plus paper.
+              </p>
+            </div>
+            <a class="lightbox-close" href="#works">
+              <span aria-hidden="true">×</span>
+              <span class="sr-only">Close image viewer</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lightbox" id="work-6" role="dialog" aria-modal="true" aria-labelledby="work-6-title">
+          <a class="lightbox-backdrop" href="#works" aria-label="Close image viewer"></a>
+          <div class="lightbox-panel">
+            <div class="lightbox-media">
+              <img src="assets/graphics/storyboard.svg" width="1600" height="1200" alt="Four-panel storyboard sheet drawn in ink and cream.">
+            </div>
+            <div class="lightbox-copy">
+              <p class="kicker">Creative work · 06</p>
+              <h3 id="work-6-title">Lantern sequence</h3>
+              <dl class="work-specs">
+                <div><dt>Type</dt><dd>Storyboard</dd></div>
+                <div><dt>Tool</dt><dd>Krita</dd></div>
+                <div><dt>Year</dt><dd>2026</dd></div>
+              </dl>
+              <p>
+                Four panels from the moment the player first picks up the lantern. The
+                sequence went into the game unchanged — rare enough that I kept the sheet.
+              </p>
+            </div>
+            <a class="lightbox-close" href="#works">
+              <span aria-hidden="true">×</span>
+              <span class="sr-only">Close image viewer</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section section--contact" id="contact">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-no">05</p>
+          <h2>Contact</h2>
+          <p class="section-lede">
+            Email is the fastest way to reach me. I answer within a day or two, and I am
+            happy to send builds or recordings of anything on this site.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-main reveal">
+            <p class="kicker">Open to internships</p>
+            <p class="contact-title">Let's make something<br><em>a little strange.</em></p>
+            <a class="contact-mail" href="mailto:johnmarkdayon@gmail.com">johnmarkdayon@gmail.com</a>
+          </div>
+
+          <ul class="contact-links reveal">
+            <li>
+              <a href="https://github.com" target="_blank" rel="noopener">
+                <span class="link-name">GitHub</span>
+                <span class="link-note">Code, coursework, this site</span>
+                <span class="link-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://itch.io" target="_blank" rel="noopener">
+                <span class="link-name">itch.io</span>
+                <span class="link-note">Builds and jam entries</span>
+                <span class="link-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.artstation.com" target="_blank" rel="noopener">
+                <span class="link-name">ArtStation</span>
+                <span class="link-note">Illustration and character work</span>
+                <span class="link-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com" target="_blank" rel="noopener">
+                <span class="link-name">LinkedIn</span>
+                <span class="link-note">For recruiters and internships</span>
+                <span class="link-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <p class="footer-mark" aria-hidden="true">JD</p>
+        <p class="footer-name">John Mark Dayon</p>
+        <p class="footer-claim">
+          BSEMC student, game development track.<br>
+          Building small games until they get bigger.
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <h3>Sections</h3>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#works">Creative works</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-colophon">
+        <h3>Colophon</h3>
+        <p>
+          Hand-written HTML and CSS, no JavaScript. Set in Fraunces, Inter and IBM Plex
+          Mono (Google Fonts, SIL Open Font License). All illustrations, covers and
+          gallery pieces are original vector artwork made for this portfolio, drafted
+          with AI assistance and edited by hand.
+        </p>
+        <p class="footer-legal">
+          <span>Last updated December 2026</span>
+          <a href="#top">Back to top</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

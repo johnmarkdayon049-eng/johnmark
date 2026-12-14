@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200" role="img" aria-labelledby="ptTitle ptDesc">
+  <title id="ptTitle">Sari-Sari pixel tile set</title>
+  <desc id="ptDesc">A dark presentation board showing six pixel-art ground tiles for grass, stone, water and timber, with a colour palette strip.</desc>
+  <defs>
+    <pattern id="pxGrass" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="#3c6b45"/>
+      <rect width="24" height="24" fill="#457a4f"/>
+      <rect x="24" y="24" width="24" height="24" fill="#345c3c"/>
+      <rect x="24" y="0" width="12" height="12" fill="#518a58"/>
+    </pattern>
+    <pattern id="pxStone" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="#8a8b90"/>
+      <rect width="24" height="24" fill="#96989d"/>
+      <rect x="24" y="24" width="24" height="24" fill="#7b7d82"/>
+      <rect y="24" width="12" height="12" fill="#a3a5aa"/>
+    </pattern>
+    <pattern id="pxWater" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="#2f5d8a"/>
+      <rect width="24" height="24" fill="#3a6f9e"/>
+      <rect x="24" y="24" width="24" height="24" fill="#284f77"/>
+      <rect x="12" y="36" width="12" height="12" fill="#5b93c0"/>
+    </pattern>
+    <pattern id="pxWood" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="#a8783f"/>
+      <rect width="24" height="24" fill="#b8864a"/>
+      <rect x="24" y="24" width="24" height="24" fill="#94683a"/>
+      <rect x="24" y="0" width="24" height="6" fill="#c99a5c"/>
+    </pattern>
+    <pattern id="pxMoss" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="#6b7a48"/>
+      <rect width="24" height="24" fill="#7a8a51"/>
+      <rect x="24" y="24" width="24" height="24" fill="#5d6b3e"/>
+      <rect x="0" y="24" width="12" height="12" fill="#8b9a5e"/>
+    </pattern>
+    <pattern id="pxPath" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="#b9a588"/>
+      <rect width="24" height="24" fill="#c5b295"/>
+      <rect x="24" y="24" width="24" height="24" fill="#ac9678"/>
+      <rect x="12" y="12" width="12" height="12" fill="#d0bfa4"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1200" fill="#14181d"/>
+  <g stroke="#2a3238" stroke-width="1">
+    <path d="M0 300h1600M0 600h1600M0 900h1600M400 0v1200M800 0v1200M1200 0v1200"/>
+  </g>
+
+  <text x="70" y="120" font-family="Consolas, monospace" font-size="22" letter-spacing="6" fill="#c8442c">TILE SHEET 01</text>
+  <text x="70" y="196" font-family="Georgia, serif" font-size="58" fill="#e8e3d9">Sari-Sari ground tiles</text>
+
+  <g>
+    <rect x="70" y="250" width="340" height="340" fill="url(#pxGrass)"/>
+    <rect x="430" y="250" width="340" height="340" fill="url(#pxStone)"/>
+    <rect x="790" y="250" width="340" height="340" fill="url(#pxWater)"/>
+    <rect x="1150" y="250" width="340" height="340" fill="url(#pxWood)"/>
+    <rect x="250" y="620" width="340" height="340" fill="url(#pxMoss)"/>
+    <rect x="610" y="620" width="340" height="340" fill="url(#pxPath)"/>
+  </g>
+  <g fill="none" stroke="#14181d" stroke-width="6">
+    <rect x="70" y="250" width="340" height="340"/>
+    <rect x="430" y="250" width="340" height="340"/>
+    <rect x="790" y="250" width="340" height="340"/>
+    <rect x="1150" y="250" width="340" height="340"/>
+    <rect x="250" y="620" width="340" height="340"/>
+    <rect x="610" y="620" width="340" height="340"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="17" letter-spacing="4" fill="#8b939b">
+    <text x="70" y="616">GRASS_01</text>
+    <text x="430" y="616">STONE_02</text>
+    <text x="790" y="616">WATER_03</text>
+    <text x="1150" y="616">TIMBER_04</text>
+    <text x="250" y="986">MOSS_05</text>
+    <text x="610" y="986">PATH_06</text>
+  </g>
+  <g font-family="Consolas, monospace" font-size="17" letter-spacing="4" fill="#5f676e">
+    <text x="70" y="332">16 × 16 PX · 4× SCALE</text>
+  </g>
+
+  <!-- palette -->
+  <g transform="translate(1150,640)">
+    <text x="0" y="-16" font-family="Consolas, monospace" font-size="17" letter-spacing="4" fill="#8b939b">PALETTE</text>
+    <rect x="0" y="0" width="56" height="56" fill="#3c6b45"/>
+    <rect x="64" y="0" width="56" height="56" fill="#457a4f"/>
+    <rect x="128" y="0" width="56" height="56" fill="#2f5d8a"/>
+    <rect x="192" y="0" width="56" height="56" fill="#8a8b90"/>
+    <rect x="256" y="0" width="56" height="56" fill="#a8783f"/>
+    <rect x="0" y="64" width="56" height="56" fill="#b9a588"/>
+    <rect x="64" y="64" width="56" height="56" fill="#6b7a48"/>
+    <rect x="128" y="64" width="56" height="56" fill="#e8e3d9"/>
+    <rect x="192" y="64" width="56" height="56" fill="#c8442c"/>
+    <rect x="256" y="64" width="56" height="56" fill="#14181d" stroke="#3a4248" stroke-width="2"/>
+  </g>
+
+  <text x="70" y="1130" font-family="Consolas, monospace" font-size="19" letter-spacing="5" fill="#8b939b">ASEPRITE · 32 COLOURS · 2025</text>
+</svg>
